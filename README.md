@@ -9,9 +9,9 @@ This repository contains practical lab tasks and exercises completed for the Sof
 | Lab 4 | Handling Alerts and Pop-ups in Selenium |
 | Lab 5 | Waiting Mechanisms in Selenium |
 | Lab 6 | Taking Screenshots in Selenium |
-| Lab 7 | Selenium Practical Tasks |
-| Lab 8 | Selenium Practical Tasks |
-| Lab 9 | Selenium Practical Tasks |
+| Lab 7 | Launch Browser & Navigate URLs |
+| Lab 8 | Locating Web Elements|
+| Lab 9 | Interacting with Form Elements|
 
 ## Technologies Used
 
