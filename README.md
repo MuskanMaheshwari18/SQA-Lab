@@ -1,33 +1,50 @@
-# SQA Lab – Selenium Automation
+# Software Quality Assurance (SQA) Lab
 
-## About This Repository
-This repository contains my Software Quality Assurance (SQA) lab tasks and practical work using Python and Selenium WebDriver.
+This repository contains practical lab tasks and exercises completed for the Software Quality Assurance course.
+
+## Repository Contents
+
+| Lab | Topic |
+|---|---|
+| Lab 4 | Handling Alerts and Pop-ups in Selenium |
+| Lab 5 | Waiting Mechanisms in Selenium |
+| Lab 6 | Taking Screenshots in Selenium |
+| Lab 7 | Selenium Practical Tasks |
+| Lab 8 | Selenium Practical Tasks |
+| Lab 9 | Selenium Practical Tasks |
 
 ## Technologies Used
+
 - Python
 - Selenium WebDriver
 - Google Chrome
-- Visual Studio Code
+- VS Code
+- Git and GitHub
 
-## Repository Structure
-- **Lab-7:** Selenium practical tasks and output screenshots.
-- **Lab-8:** Selenium practical tasks and output screenshots.
-- **Lab-9:** Selenium practical tasks and output screenshots.
+## Requirements
 
-## Setup Instructions
-1. Install Python.
-2. Install Selenium:
-   ```bash
-   py -m pip install selenium
-   ```
-3. Make sure Google Chrome is installed.
-4. Open the required Python file in VS Code.
-5. Run the script.
+Install Python and Selenium before running the scripts.
+
+```bash
+pip install selenium
+```
+
+## How to Run
+
+1. Clone this repository.
+2. Open the required Lab folder.
+3. Open the Python file.
+4. Run the script using Python.
+
+```bash
+python filename.py
+```
 
 ## Purpose
-This repository is maintained for academic learning and practical implementation of software testing concepts using Selenium.
 
-## Author
-Muskan Maheshwari
+The purpose of this repository is to practice software testing concepts and automate web browser interactions using Selenium WebDriver.
 
-**Course:** Software Quality Assurance (SQA)
+---
+
+**Course:** Software Quality Assurance  
+**Repository:** SQA-Lab
